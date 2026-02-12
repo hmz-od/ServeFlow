@@ -12,8 +12,8 @@ type Props = {
 export default function MenuItemCard({ item, qty = 0, onAdd, onRemove }: Props) {
   return (
     <div className="flex gap-3 rounded-3xl border border-slate-100 bg-white p-3 shadow-sm">
-      {item.image && (
-        <img src={item.image} alt={item.name} className="h-20 w-20 rounded-2xl object-cover" loading="lazy" />
+      {item.image_url && (
+        <img src={item.image_url} alt={item.name} className="h-20 w-20 rounded-2xl object-cover" loading="lazy" />
       )}
       <div className="flex flex-1 flex-col">
         <div className="flex items-start justify-between gap-3">

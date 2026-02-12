@@ -5,8 +5,8 @@ import {
   ShieldCheck,
   Smartphone,
 } from 'lucide-react'
-import { CustomerMenu } from './components/CustomerMenu'
-import { DashboardView } from './components/DashboardView'
+import { CustomerMenu } from '@/components/menu/CustomerMenu'
+import DashboardView from '@/components/dashboard/DashboardView'
 
 const heroMetrics = [
   { label: 'Restaurants live', value: '124' },
@@ -166,7 +166,7 @@ function App() {
 
         <section id="dashboard" className="grid items-center gap-10 rounded-[40px] border border-white/60 bg-white/95 p-8 shadow-2xl shadow-slate-900/5 lg:grid-cols-2">
           <div className="order-2 lg:order-1">
-            <DashboardView />
+            <DashboardView restaurantId="mock-id" />
           </div>
           <div className="order-1 space-y-6 lg:order-2">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Restaurant dashboard</p>

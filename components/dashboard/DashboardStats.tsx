@@ -23,7 +23,7 @@ export default function DashboardStats({ restaurantId }: { restaurantId: string 
 
     if (!data) return
 
-    const revenue = data.reduce((acc, order) => acc + order.total, 0)
+    const revenue = data.reduce((acc: number, order: any) => acc + (order.total_price || 0), 0)
 
     setStats({
       revenue,

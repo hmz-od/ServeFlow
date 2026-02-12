@@ -1,7 +1,7 @@
-import { createClient } from "@/lib/supabaseServer"
+import { createClient } from "@/lib/supabase/server"
 
 export async function getMenuByRestaurant(restaurantId: string) {
-  const supabase = await createClient()
+  const supabase = createClient()
 
   const { data, error } = await supabase
     .from("menu_items")
